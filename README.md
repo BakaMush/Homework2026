@@ -16,7 +16,7 @@
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-Copy-Item .env.example .env
+copy .env.example .env
 ~~~
 
 打开 `.env`，在 `LLM_API_KEY=` 后填写自己的密钥。`LLM_BASE_URL` 是接口地址，`LLM_MODEL_ID` 是模型名。请勿将真实密钥写入公开模板 `.env.example`，也不要提交 `.env`。
