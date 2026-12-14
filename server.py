@@ -35,7 +35,7 @@ async def reply(websocket, chat_id, messages, request_id):
         if response:
             messages.append({"role": "assistant", "content": response})
 
-IDLE_SECONDS = 10
+IDLE_SECONDS = 60
 MAX_CHATS = 5
 
 async def reply_then_wait(websocket, chat_id, messages, request_id):
