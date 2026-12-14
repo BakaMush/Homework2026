@@ -10,15 +10,18 @@
 
 ## 本地运行
 
-测试环境：Windows、Python 3.14.6、需要可用的 API 密钥。
-在项目根目录打开 PowerShell。首次运行时创建虚拟环境、安装依赖：
+测试环境：Windows、Python 3.14.6。运行前请准备可用的 DeepSeek API 密钥。
+在项目根目录打开 PowerShell。首次运行时创建虚拟环境、安装依赖并复制配置模板：
 
 ~~~powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+Copy-Item .env.example .env
 ~~~
 
-用编辑器打开 .env，在 LLM_API_KEY 等号后填写自己的密钥。LLM_BASE_URL 是接口地址，LLM_MODEL_ID 是模型名。接着启动服务器：
+打开 `.env`，在 `LLM_API_KEY=` 后填写自己的密钥。`LLM_BASE_URL` 是接口地址，`LLM_MODEL_ID` 是模型名。请勿将真实密钥写入公开模板 `.env.example`，也不要提交 `.env`。
+
+保存配置后，运行以下命令启动服务器：
 
 ~~~powershell
 .\.venv\Scripts\python.exe server.py
